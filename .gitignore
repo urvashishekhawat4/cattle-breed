@@ -1,0 +1,22 @@
+# Ignore large data directories and files
+data/
+rajasthan_cattle_dataset_2/
+*.zip
+*.pth
+*.h5
+*.hdf5
+
+# Backup
+.git_backup/
+
+# Mac OS files
+__MACOSX/
+.DS_Store
+
+# Python cache and environments
+__pycache__/
+*.pyc
+*.pyo
+venv/
+env/
+.env
